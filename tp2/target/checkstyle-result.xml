@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="9.3">
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/package-info.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/User.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/Resa.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/exceptions/MissingParameterException.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/filters/package-info.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/filters/Auth.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/filters/Author.java">
+<error line="1" severity="error" message="Il manque un caractère NewLine à la fin du fichier." source="com.puppycrawl.tools.checkstyle.checks.NewlineAtEndOfFileCheck"/>
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/package-info.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/ResaList.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/UserServ.java">
+<error line="19" column="24" severity="error" message="Il manque une espace avant &apos;=&apos;." source="com.puppycrawl.tools.checkstyle.checks.whitespace.WhitespaceAroundCheck"/>
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/Connect.java">
+<error line="55" column="9" severity="error" message="Il manque une espace après &apos;}&apos;." source="com.puppycrawl.tools.checkstyle.checks.whitespace.WhitespaceAroundCheck"/>
+<error line="79" column="13" severity="error" message="Il manque une espace après &apos;}&apos;." source="com.puppycrawl.tools.checkstyle.checks.whitespace.WhitespaceAroundCheck"/>
+<error line="81" column="13" severity="error" message="Il manque une espace après &apos;}&apos;." source="com.puppycrawl.tools.checkstyle.checks.whitespace.WhitespaceAroundCheck"/>
+<error line="84" column="9" severity="error" message="Il manque une espace après &apos;}&apos;." source="com.puppycrawl.tools.checkstyle.checks.whitespace.WhitespaceAroundCheck"/>
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/UserList.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/Init.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/package-info.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/ResaDao.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/AbstractListDao.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/Dao.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/UserDao.java">
+</file>
+<file name="/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/AbstractMapDao.java">
+</file>
+</checkstyle>

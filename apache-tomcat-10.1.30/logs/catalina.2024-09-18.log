@@ -1,0 +1,609 @@
+18-Sep-2024 11:43:32.945 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 11:43:32.952 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 11:43:32.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 11:43:32.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 11:43:32.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 11:43:32.953 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 11:43:32.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 11:43:32.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 11:43:32.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 11:43:32.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 11:43:32.954 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 11:43:32.973 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 11:43:32.974 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 11:43:32.975 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 11:43:32.977 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 11:43:33.361 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 11:43:33.398 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [775] millisecondes
+18-Sep-2024 11:43:33.462 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 11:43:33.462 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 11:43:33.486 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 11:43:34.717 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 11:43:34.795 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 306] ms
+18-Sep-2024 11:43:34.796 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 11:43:34.844 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [48] ms
+18-Sep-2024 11:43:34.844 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 11:43:34.877 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [32] ms
+18-Sep-2024 11:43:34.877 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 11:43:34.904 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [27] ms
+18-Sep-2024 11:43:34.905 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 11:43:35.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [239] ms
+18-Sep-2024 11:43:35.144 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 11:43:35.168 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [24] ms
+18-Sep-2024 11:43:35.175 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 11:43:35.191 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1792] millisecondes
+18-Sep-2024 12:06:43.843 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 12:06:43.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 12:06:43.849 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 12:06:43.850 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 12:06:43.851 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:06:43.851 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:06:43.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 12:06:43.866 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 12:06:43.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 12:06:43.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 12:06:43.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 12:06:43.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 12:06:43.868 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 12:06:43.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 12:06:43.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 12:06:43.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 12:06:43.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:06:43.869 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:06:43.870 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 12:06:43.875 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 12:06:44.298 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:06:44.319 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Echec d'initialisation du composant [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: L'initialisation du gestionnaire de protocole a échoué
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1030)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:525)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:957)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:708)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:731)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:302)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:239)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:194)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1304)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1317)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:79)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1028)
+		... 13 more
+18-Sep-2024 12:06:44.320 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [778] millisecondes
+18-Sep-2024 12:06:44.382 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 12:06:44.383 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 12:06:44.406 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 12:06:45.596 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 12:06:45.692 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 282] ms
+18-Sep-2024 12:06:45.693 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 12:06:45.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [51] ms
+18-Sep-2024 12:06:45.745 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 12:06:45.783 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [38] ms
+18-Sep-2024 12:06:45.784 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 12:06:45.816 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [31] ms
+18-Sep-2024 12:06:45.816 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 12:06:46.066 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [250] ms
+18-Sep-2024 12:06:46.067 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 12:06:46.091 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [24] ms
+18-Sep-2024 12:06:46.101 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1780] millisecondes
+18-Sep-2024 12:06:46.106 SEVERE [main] org.apache.catalina.core.StandardServer.await Impossible de créer le sokcet d'arrêt du serveur à l'adresse [localhost] et au port [8005] (port de base [8005] et offset [0])
+	java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:533)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:847)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+18-Sep-2024 12:06:46.107 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 12:06:46.107 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 12:06:46.139 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:06:46.141 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:06:55.575 INFO [main] org.apache.catalina.core.StandardServer.await Une commande d'arrêt valide a été reçue sur le port d'arrêt, arrêt de l'instance du serveur
+18-Sep-2024 12:06:55.576 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 12:06:55.579 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 12:06:55.609 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:06:55.615 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:27.961 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 12:07:27.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 12:07:27.967 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 12:07:27.968 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 12:07:27.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:27.969 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:27.983 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 12:07:27.983 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 12:07:27.984 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 12:07:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 12:07:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 12:07:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:27.985 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 12:07:27.987 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 12:07:28.379 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:28.398 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Echec d'initialisation du composant [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: L'initialisation du gestionnaire de protocole a échoué
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1030)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:525)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:957)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:708)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:731)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:302)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:239)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:194)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1304)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1317)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:79)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1028)
+		... 13 more
+18-Sep-2024 12:07:28.399 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [751] millisecondes
+18-Sep-2024 12:07:28.458 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 12:07:28.459 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 12:07:28.478 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 12:07:29.676 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 12:07:29.759 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 278] ms
+18-Sep-2024 12:07:29.761 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 12:07:29.814 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [52] ms
+18-Sep-2024 12:07:29.814 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 12:07:29.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [36] ms
+18-Sep-2024 12:07:29.851 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 12:07:29.881 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [29] ms
+18-Sep-2024 12:07:29.881 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 12:07:30.121 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [240] ms
+18-Sep-2024 12:07:30.122 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 12:07:30.163 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [40] ms
+18-Sep-2024 12:07:30.177 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1777] millisecondes
+18-Sep-2024 12:07:30.182 SEVERE [main] org.apache.catalina.core.StandardServer.await Impossible de créer le sokcet d'arrêt du serveur à l'adresse [localhost] et au port [8005] (port de base [8005] et offset [0])
+	java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:533)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:847)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+18-Sep-2024 12:07:30.183 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 12:07:30.183 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 12:07:30.228 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:30.231 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:45.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 12:07:45.797 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 12:07:45.797 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 12:07:45.797 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 12:07:45.797 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:45.798 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:45.811 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 12:07:45.812 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 12:07:45.812 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 12:07:45.812 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 12:07:45.812 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 12:07:45.812 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 12:07:45.813 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 12:07:45.813 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 12:07:45.814 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 12:07:45.814 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 12:07:45.814 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:45.814 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:07:45.814 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 12:07:45.817 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 12:07:46.240 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:46.277 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [834] millisecondes
+18-Sep-2024 12:07:46.352 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 12:07:46.353 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 12:07:46.380 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 12:07:47.507 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 12:07:47.584 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 201] ms
+18-Sep-2024 12:07:47.586 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 12:07:47.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [52] ms
+18-Sep-2024 12:07:47.638 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 12:07:47.674 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [35] ms
+18-Sep-2024 12:07:47.675 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 12:07:47.702 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [28] ms
+18-Sep-2024 12:07:47.702 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 12:07:47.948 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [246] ms
+18-Sep-2024 12:07:47.949 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 12:07:47.977 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [28] ms
+18-Sep-2024 12:07:47.985 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:07:48.002 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1724] millisecondes
+18-Sep-2024 12:08:27.689 INFO [main] org.apache.catalina.core.StandardServer.await Une commande d'arrêt valide a été reçue sur le port d'arrêt, arrêt de l'instance du serveur
+18-Sep-2024 12:08:27.689 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 12:08:27.694 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 12:08:27.723 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:08:27.729 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:11:50.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 12:11:50.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 12:11:50.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 12:11:50.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 12:11:50.540 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 12:11:50.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 12:11:50.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 12:11:50.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 12:11:50.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 12:11:50.541 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:11:50.542 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:11:50.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 12:11:50.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 12:11:50.565 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 12:11:50.565 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 12:11:50.565 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 12:11:50.565 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:11:50.565 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 12:11:50.566 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 12:11:50.568 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 12:11:51.045 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:11:51.088 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [950] millisecondes
+18-Sep-2024 12:11:51.167 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 12:11:51.167 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 12:11:51.187 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 12:11:52.416 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 12:11:52.506 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 315] ms
+18-Sep-2024 12:11:52.508 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 12:11:52.558 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [50] ms
+18-Sep-2024 12:11:52.559 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 12:11:52.594 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [34] ms
+18-Sep-2024 12:11:52.594 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 12:11:52.619 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [24] ms
+18-Sep-2024 12:11:52.619 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 12:11:52.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [269] ms
+18-Sep-2024 12:11:52.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 12:11:52.931 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [43] ms
+18-Sep-2024 12:11:52.941 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 12:11:52.961 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1871] millisecondes
+18-Sep-2024 14:37:22.697 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 14:37:22.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 14:37:22.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 14:37:22.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 14:37:22.704 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:37:22.705 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:37:22.719 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 14:37:22.719 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 14:37:22.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 14:37:22.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 14:37:22.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 14:37:22.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:37:22.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:37:22.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 14:37:22.723 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 14:37:23.098 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:37:23.114 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Echec d'initialisation du composant [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: L'initialisation du gestionnaire de protocole a échoué
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1030)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:525)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:957)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:708)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:731)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:302)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:337)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:294)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:239)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:194)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1304)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1317)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:79)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1028)
+		... 13 more
+18-Sep-2024 14:37:23.116 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [729] millisecondes
+18-Sep-2024 14:37:23.171 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 14:37:23.171 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 14:37:23.193 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 14:37:24.326 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 14:37:24.412 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 217] ms
+18-Sep-2024 14:37:24.413 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 14:37:24.463 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [50] ms
+18-Sep-2024 14:37:24.464 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 14:37:24.500 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [36] ms
+18-Sep-2024 14:37:24.501 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 14:37:24.526 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [25] ms
+18-Sep-2024 14:37:24.526 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 14:37:24.805 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [279] ms
+18-Sep-2024 14:37:24.806 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 14:37:24.838 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [32] ms
+18-Sep-2024 14:37:24.846 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1729] millisecondes
+18-Sep-2024 14:37:24.850 SEVERE [main] org.apache.catalina.core.StandardServer.await Impossible de créer le sokcet d'arrêt du serveur à l'adresse [localhost] et au port [8005] (port de base [8005] et offset [0])
+	java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:555)
+		at java.base/sun.nio.ch.Net.bind(Net.java:544)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:648)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:388)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:274)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:533)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:847)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+18-Sep-2024 14:37:24.851 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 14:37:24.852 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 14:37:24.883 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:37:24.887 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:47:25.869 INFO [main] org.apache.catalina.core.StandardServer.await Une commande d'arrêt valide a été reçue sur le port d'arrêt, arrêt de l'instance du serveur
+18-Sep-2024 14:47:25.870 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 14:47:25.873 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 14:47:25.903 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:47:25.909 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:47:28.461 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 14:47:28.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 14:47:28.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 14:47:28.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 14:47:28.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 14:47:28.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 14:47:28.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-17.0.12
+18-Sep-2024 14:47:28.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      17.0.12+8-LTS-286
+18-Sep-2024 14:47:28.471 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 14:47:28.471 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:47:28.471 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:47:28.487 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/Téléchargements/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 14:47:28.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 14:47:28.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 14:47:28.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 14:47:28.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 14:47:28.488 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/Téléchargements/apache-tomcat-10.1.30
+18-Sep-2024 14:47:28.489 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/Téléchargements/apache-tomcat-10.1.30/temp
+18-Sep-2024 14:47:28.491 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 14:47:28.894 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:47:28.929 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [778] millisecondes
+18-Sep-2024 14:47:28.993 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 14:47:28.994 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 14:47:29.015 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 14:47:30.079 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 14:47:30.163 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 144] ms
+18-Sep-2024 14:47:30.165 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 14:47:30.214 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [50] ms
+18-Sep-2024 14:47:30.215 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 14:47:30.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [36] ms
+18-Sep-2024 14:47:30.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 14:47:30.277 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [26] ms
+18-Sep-2024 14:47:30.278 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 14:47:30.499 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [220] ms
+18-Sep-2024 14:47:30.499 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 14:47:30.522 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/Téléchargements/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [22] ms
+18-Sep-2024 14:47:30.529 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 14:47:30.543 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1613] millisecondes
+18-Sep-2024 21:34:07.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 21:34:07.898 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 21:34:07.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 21:34:07.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 21:34:07.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 21:34:07.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 21:34:07.899 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-21.0.4
+18-Sep-2024 21:34:07.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      21.0.4+8-LTS-274
+18-Sep-2024 21:34:07.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 21:34:07.900 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 21:34:07.901 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 21:34:07.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 21:34:07.913 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 21:34:07.914 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 21:34:07.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 21:34:07.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 21:34:07.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 21:34:07.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 21:34:07.915 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/apache-tomcat-10.1.30/temp
+18-Sep-2024 21:34:07.918 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 21:34:08.372 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 21:34:08.409 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [873] millisecondes
+18-Sep-2024 21:34:08.473 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 21:34:08.474 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 21:34:08.496 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 21:34:09.506 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 21:34:09.576 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 075] ms
+18-Sep-2024 21:34:09.577 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 21:34:09.655 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [77] ms
+18-Sep-2024 21:34:09.657 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 21:34:09.700 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [42] ms
+18-Sep-2024 21:34:09.700 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 21:34:09.733 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [33] ms
+18-Sep-2024 21:34:09.733 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 21:34:09.989 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [256] ms
+18-Sep-2024 21:34:09.989 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 21:34:10.012 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [23] ms
+18-Sep-2024 21:34:10.019 INFO [main] org.apache.coyote.AbstractProtocol.start Démarrage du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 21:34:10.039 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1627] millisecondes
+18-Sep-2024 22:12:17.200 WARNING [main] org.apache.catalina.core.StandardServer.await Une commande d'arrêt invalide [] a été reçue
+18-Sep-2024 22:13:01.253 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom version serveur :              Apache Tomcat/10.1.30
+18-Sep-2024 22:13:01.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Serveur compilé :                  Sep 13 2024 20:26:16 UTC
+18-Sep-2024 22:13:01.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version du serveur :               10.1.30.0
+18-Sep-2024 22:13:01.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nom de l'OS :                      Linux
+18-Sep-2024 22:13:01.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version OS :                       6.5.0-18-generic
+18-Sep-2024 22:13:01.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture :                     amd64
+18-Sep-2024 22:13:01.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home :                        /usr/lib/jvm/jdk-21.0.4
+18-Sep-2024 22:13:01.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Version JVM :                      21.0.4+8-LTS-274
+18-Sep-2024 22:13:01.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Fournisseur de la JVM :            Oracle Corporation
+18-Sep-2024 22:13:01.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE :                    /home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 22:13:01.261 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME :                    /home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 22:13:01.275 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.config.file=/home/sonia/apache-tomcat-10.1.30/conf/logging.properties
+18-Sep-2024 22:13:01.275 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djdk.tls.ephemeralDHKeySize=2048
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.lang=ALL-UNNAMED
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.io=ALL-UNNAMED
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util=ALL-UNNAMED
+18-Sep-2024 22:13:01.276 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+18-Sep-2024 22:13:01.277 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+18-Sep-2024 22:13:01.277 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.base=/home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 22:13:01.277 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Dcatalina.home=/home/sonia/apache-tomcat-10.1.30
+18-Sep-2024 22:13:01.277 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Argument de la ligne de commande : -Djava.io.tmpdir=/home/sonia/apache-tomcat-10.1.30/temp
+18-Sep-2024 22:13:01.279 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La librairie Apache Tomcat Native basée sur APR qui permet des performances optimales dans les environnements de production n'a pas été trouvée sur le java.library.path : [/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+18-Sep-2024 22:13:01.748 INFO [main] org.apache.coyote.AbstractProtocol.init Initialisation du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 22:13:01.767 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Echec d'initialisation du composant [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: L'initialisation du gestionnaire de protocole a échoué
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1030)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:525)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:957)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:708)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:731)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:302)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:344)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:301)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:239)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:194)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1304)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1317)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:79)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1028)
+		... 11 more
+18-Sep-2024 22:13:01.769 INFO [main] org.apache.catalina.startup.Catalina.load L'initialisation du serveur a pris [822] millisecondes
+18-Sep-2024 22:13:01.835 INFO [main] org.apache.catalina.core.StandardService.startInternal Démarrage du service [Catalina]
+18-Sep-2024 22:13:01.836 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Démarrage du moteur de Servlets : [Apache Tomcat/10.1.30]
+18-Sep-2024 22:13:01.860 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Déploiement de l'archive [/home/sonia/apache-tomcat-10.1.30/webapps/resas.war] de l'application web
+18-Sep-2024 22:13:02.962 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Au moins un fichier JAR a été analysé pour trouver des TLDs mais il n'en contenait pas, le mode "debug" du journal peut être activé pour obtenir une liste complète de JAR scannés sans succès ; éviter d'analyser des JARs inutilement peut améliorer sensiblement le temps de démarrage et le temps de compilation des JSPs
+18-Sep-2024 22:13:03.027 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Le déploiement de l'archive de l'application web [/home/sonia/apache-tomcat-10.1.30/webapps/resas.war] s'est terminé en [1 162] ms
+18-Sep-2024 22:13:03.029 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/manager]
+18-Sep-2024 22:13:03.077 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/manager] de l'application web s'est terminé en [48] ms
+18-Sep-2024 22:13:03.077 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/host-manager]
+18-Sep-2024 22:13:03.108 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/host-manager] de l'application web s'est terminé en [31] ms
+18-Sep-2024 22:13:03.109 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/docs]
+18-Sep-2024 22:13:03.135 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/docs] de l'application web s'est terminé en [25] ms
+18-Sep-2024 22:13:03.135 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/examples]
+18-Sep-2024 22:13:03.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/examples] de l'application web s'est terminé en [232] ms
+18-Sep-2024 22:13:03.367 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Déploiement du répertoire d'application web [/home/sonia/apache-tomcat-10.1.30/webapps/ROOT]
+18-Sep-2024 22:13:03.390 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Le déploiement du répertoire [/home/sonia/apache-tomcat-10.1.30/webapps/ROOT] de l'application web s'est terminé en [22] ms
+18-Sep-2024 22:13:03.397 INFO [main] org.apache.catalina.startup.Catalina.start Le démarrage du serveur a pris [1626] millisecondes
+18-Sep-2024 22:13:03.402 SEVERE [main] org.apache.catalina.core.StandardServer.await Impossible de créer le sokcet d'arrêt du serveur à l'adresse [localhost] et au port [8005] (port de base [8005] et offset [0])
+	java.net.BindException: Adresse déjà utilisée
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:565)
+		at java.base/sun.nio.ch.Net.bind(Net.java:554)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:391)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:278)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:533)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:847)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:795)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:345)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+18-Sep-2024 22:13:03.403 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 22:13:03.403 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 22:13:03.440 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 22:13:03.442 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 22:13:08.571 INFO [main] org.apache.catalina.core.StandardServer.await Une commande d'arrêt valide a été reçue sur le port d'arrêt, arrêt de l'instance du serveur
+18-Sep-2024 22:13:08.572 INFO [main] org.apache.coyote.AbstractProtocol.pause Le gestionnaire de protocole ["http-nio-8080"] est mis en pause
+18-Sep-2024 22:13:08.575 INFO [main] org.apache.catalina.core.StandardService.stopInternal Arrêt du service [Catalina]
+18-Sep-2024 22:13:08.610 INFO [main] org.apache.coyote.AbstractProtocol.stop Arrêt du gestionnaire de protocole ["http-nio-8080"]
+18-Sep-2024 22:13:08.622 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destruction du gestionnaire de protocole ["http-nio-8080"]

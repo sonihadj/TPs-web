@@ -1,0 +1,63 @@
+# Cache downloaded dependencies and plugins between builds.
+# Not strictly necessary, but speeds up the builds.
+#----------------------------------------------------------
+# docker image with Maven
+# use the same image for all jobs
+image: maven:3-eclipse-temurin-21-alpine
+# Utilisation de l'image Docker Maven pour tous les jobs
+#----------------------------------------------------------
+
+
+# Mise en cache des d�pendances pour acc�l�rer les builds
+cache:
+  key: "$CI_JOB_NAME"
+  paths:
+    - .m2/repository
+
+# Variables d'environnement
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+# Job pour les tests (junit)
+junit:
+  image: maven:3.9.8-eclipse-temurin-22
+  before_script:
+    - chmod 400 $CI_SSH_KEY
+    - chmod 755 ./ci/setup-mvn-proxy.sh
+    - ./ci/setup-mvn-proxy.sh
+    - cd ./$NOM_REPERTOIRE_TP_COURANT/
+  script:
+    - echo "Continuous integration not set up";
+
+# Job pour le d�ploiement
+deploy:
+  only:
+    - main
+  before_script:
+    - chmod 400 $CI_SSH_KEY
+    - chmod 755 ./ci/setup-mvn-proxy.sh
+  script:
+    # Pr�paration de l'environnement
+    - echo "NOM_REPERTOIRE_TP_COURANT=$TP_Actuel"
+    # - chmod 400 $CI_SSH_KEY
+    - ./ci/setup-mvn-proxy.sh
+    - apk add openssh-client
+
+    # Construction du projet Maven
+    - cd ./$TP_Actuel
+    - mvn "-DskipTests=true" "-Dcheckstyle.skip=true" clean package
+    - ls -l target/
+
+    # V�rification de l'existence du fichier g�n�r�
+    - if [ -f "target/resas-api.war" ]; then echo "File exists"; else echo "File not found"; exit 1; fi
+
+    # Copie du fichier WAR sur le serveur distant
+    - scp -o StrictHostKeyChecking=no -i $CI_SSH_KEY target/resas-api.war gitlabci@192.168.75.125:/opt/tomcat/webapps/v3.war
+    
+    # deployment du tp7:
+    - cd ..
+    - cd ./tp7
+    - mvn "-DskipTests=true" "-Dcheckstyle.skip=true" clean package
+    - scp -o StrictHostKeyChecking=no -i $CI_SSH_KEY target/resas-client.war gitlabci@192.168.75.125:/opt/tomcat/webapps/Client.war
+
+    - scp -o StrictHostKeyChecking=no -i $CI_SSH_KEY -r src/main/webapp/* gitlabci@192.168.75.125:/usr/share/nginx/tp7

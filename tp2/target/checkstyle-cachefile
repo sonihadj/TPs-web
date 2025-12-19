@@ -1,0 +1,20 @@
+#Sun Sep 29 01:24:50 CEST 2024
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/Resa.java=1727303410225
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/User.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/classes/package-info.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/AbstractListDao.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/AbstractMapDao.java=1727443980026
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/Dao.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/ResaDao.java=1727441270348
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/UserDao.java=1727444296178
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/daos/package-info.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/exceptions/MissingParameterException.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/filters/Auth.java=1727565727961
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/filters/package-info.java=1727267738726
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/Init.java=1727483897917
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/ResaList.java=1727565848133
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/UserList.java=1727564048385
+/home/sonia/projet-mif03/tp2/src/main/java/fr/univlyon1/m1if/m1if03/servlets/package-info.java=1727267738726
+configuration*?=31C10070EA1F6B8366E0D3E73534FC52D7B2BC3D
+module-resource*?\:checkstyle-suppressions.xml=7E6402839B22CEC2EEB037A23C005D27A94A7A90
+module-resource*?\:checkstyle-xpath-suppressions.xml=F7C93768AC68732DCE9FBB1133003D5EFD64BD6B

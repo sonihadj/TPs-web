@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIF-RESAS</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+
+    <link rel="stylesheet" href="css/app.css">
+    <script type="application/javascript" src="js/api-base.js"></script>
+    <script type="application/javascript" src="js/client.js"></script>
+    <script type="application/javascript" src="js/spa.js"></script>
+    <script type="module" src="https://unpkg.com/mustache@latest"></script>
+</head>
+<body>
+<header>
+    <h1 class="header-titre">MIF-RESAS</h1>
+    <div class="wrapper">
+        <p class="header-user requiresConnection">Bonjour <strong id="userName"></strong></p>
+        <p class="header-deco requiresConnection"><a href='#deco'>Déconnexion</a></p>
+    </div>
+</header>
+
+<div class="wrapper">
+    <aside class="menu">
+        <h2>Menu</h2>
+        <ul class="nav flex-column">
+            <li class="nav-link"><a href='#index'>Accueil</a></li>
+            <li class="requiresDisconnection nav-link"><a class="requiresDisconnection" href='#connect'>Connexion</a></li>
+            <li class="requiresConnection nav-link"><a href='#user'>Mon compte</a></li>
+            <li class="requiresConnection nav-link"><a href='#reservationList'>Voir les réservations</a></li>
+            <li class="requiresConnection nav-link"><a href='#createReservation'>Créer une réservation</a></li>
+        </ul>
+    </aside>
+
+    <article class="contenu">
+        <div id="requestResult" class="alert"></div>
+
+        <section id='index' class='active'>
+            <h2>On se fait un tennis ?</h2>
+
+            <p class="requiresDisconnection">Actuellement : <strong id="nbUsers">...</strong> utilisateurs inscrits.</p>
+            <p class="requiresConnection"><strong>Bienvenue <span id="indexName">...</span> !</strong></p>
+            <p class="requiresConnection">Actuellement, vous organisez <span id="indexOwned">...</span> réservations et êtes inscrit.e à <span id="indexRegistered">...</span> réservations.</p>
+            <!--
+                TODO À vous de modifier ces paragraphes pour qu'ils affichent les bonnes données et qu'ils se remettent à jour à chaque affichage
+            -->
+        </section>
+
+        <section id='connect' class='inactive'>
+            <h2>Connectez-vous pour accéder aux reservations</h2>
+            <table>
+                <tr><td><label for="login_input">Login :</label></td><td><input class="form-control" type="text" id="login_input"></td></tr>
+                <tr><td><label for="name_input">Nom :</label></td><td><input class="form-control" type="text" id="name_input"></td></tr>
+                <tr><td><button type="button" class="btn btn-secondary" id="login_button" onclick="connect()">Connexion</button></td></tr>
+            </table>
+        </section>
+
+        <section id='deco' class='inactive'>
+            <h2>Déconnexion</h2>
+            <p>Cliquez ici pour vous déconnecter :
+                <button type="button" class="btn btn-secondary" id="logout_button" onclick="deco()">Déconnexion</button>
+            </p>
+        </section>
+
+        <section id='user' class='inactive'>
+            <!-- EXEMPLE -->
+            <h2>Utilisateur toto</h2>
+
+            <div class ="row">
+                <div class="col-sm-8">
+                    Nom :
+                    <span id="nom_update_input" contenteditable="true">Toto</span>
+                </div>
+                <div class="col-sm-4">
+                    <button type="button" class="btn btn-secondary" id="user_update_button">Modifier</button>
+                </div>
+            </div>
+            <br>
+            <div>
+                <strong>Organisateur des réservations :</strong>
+                <table>
+                    <tr>
+                        <th>Court</th>
+                        <th>Date</th>
+                        <th>Heure</th>
+                        <th>Organisateur</th>
+                    </tr>
+                    <tr class="owned">
+                        <td><a href="#reservation/0">Court central</a></td>
+                        <td>Mercredi 20 décembre 2024</td>
+                        <td>18:30</td>
+                        <td><a href="#user/toto">toto</a></td>
+                    </tr>
+                </table>
+            </div>
+            <br>
+            <div>
+                <strong>Inscrit aux réservations :</strong>
+                <table>
+                    <tr>
+                        <th>Court</th>
+                        <th>Date</th>
+                        <th>Heure</th>
+                        <th>Organisateur</th>
+                    </tr>
+                    <tr class="registered">
+                        <td><a href="#reservation/0">Court central</a></td>
+                        <td>Mercredi 20 décembre 2024</td>
+                        <td>18:30</td>
+                        <td><a href="#user/toto">toto</a></td>
+                    </tr>
+                    <tr class="registered">
+                        <td><a href="#reservation/4">Court 2</a></td>
+                        <td>Samedi 14 décembre 2024</td>
+                        <td>10:00</td>
+                        <td><a href="#user/titi">titi</a></td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+        <script id="userTemplate" type="x-tmpl-mustache">
+            <h2>Utilisateur {{ login }}</h2>
+
+            <div class ="row">
+                <div class="col-sm-8">
+                    Nom :
+                    <span id="nom_update_input" contenteditable="true">{{name}}</span>
+                </div>
+                <div class="col-sm-4">
+                    <button type="button" class="btn btn-secondary" id="user_update_button" onclick="openUserUpdateModal()">Modifier</button>
+                </div>
+            </div>
+            <br>
+
+            <!------------------------------------------------>
+            <div id="userUpdateModal" style="display: none;">
+                <form id="updateUserForm">
+                    <label for="userNameInput">Nom :</label>
+                    <input type="text" id="userNameInput" value="{{name}}">
+                    <button type="button" onclick="submitUserUpdate()">Enregistrer</button>
+                    <button type="button" onclick="closeModal()">Annuler</button>
+                </form>
+            </div>
+            <!------------------------------------------------>
+            <div>
+                <strong>Organisateur des réservations :</strong>
+            <table>
+                <tr>
+                    <th>Court</th>
+                    <th>Date</th>
+                    <th>Heure</th>
+                    <th>Organisateur</th>
+                </tr>
+                {{#ownedReservations}}
+                    {{> resume}}
+                {{/ownedReservations}}
+            </table>
+            </div>
+            <br>
+            <div>
+                <strong>Inscrit aux réservations :</strong>
+            <table>
+                <tr>
+                    <th>Court</th>
+                    <th>Date</th>
+                    <th>Heure</th>
+                    <th>Organisateur</th>
+                </tr>
+                {{#registeredReservations}}
+                    {{> resume}}
+                {{/registeredReservations}}
+            </table>
+            </div>
+        </script>
+        <!--
+            TODO Envoyer la requête de modification du nom et mettre à jour dans l'interface
+            Remarque : le template utilise le "partial" reservationResumeTemplate, mais ne fait pas la requête pour en avoir le contenu
+            TODO afficher les résumés des réservations de chacune des 2 listes, avec la classe CSS et les liens
+        -->
+
+        <section id='reservationList' class='inactive'>
+            <!-- EXEMPLE -->
+            <h2>Liste des reservations</h2>
+            <br>
+            <div class="list">
+                <table>
+                    <tr>
+                        <th>Court</th>
+                        <th>Date</th>
+                        <th>Heure</th>
+                        <th>Organisateur</th>
+                    </tr>
+                    <tr class="owned">
+                        <td><a href="#reservation/0">Court central</a></td>
+                        <td>Mercredi 20 décembre 2024</td>
+                        <td>18:30</td>
+                        <td><a href="#user/toto">toto</a></td>
+                    </tr>
+                    <tr>
+                        <td><a href="#reservation/2">Court 1</a></td>
+                        <td>Mardi 30 février 2052</td>
+                        <td>00:02</td>
+                        <td><a href="#user/tata">tata</a></td>
+                    </tr>
+                    <tr class="registered">
+                        <td><a href="#reservation/4">Court 2</a></td>
+                        <td id="test"></td>
+                        <td id="test2"></td>
+                        <td><a href="#user/titi">titi</a></td>
+                    </tr>
+                </table>
+            </div>
+            <!--
+                REMARQUE : les classes de style correspondent au status de la réservation pour l'utlisateur.
+            -->
+        </section>
+        <script id="reservationListTemplate" type="x-tmpl-mustache">
+            <h2>Liste des réservations</h2>
+            <table>
+                <tr>
+                    <th>Court</th>
+                    <th>Date</th>
+                    <th>Heure</th>
+                    <th>Organisateur</th>
+                    <th>Action</th>
+                </tr>
+            {{#resumes}}
+                           <tr>
+                    <td><a href="#{{resaId}}">{{courtId}}</a></td>
+                    <td>{{startDate}}</td>
+                    <td>{{startTime}}</td>
+                    <td>{{ownerId}}</td>
+                    <td>
+                        {{#isRegistered}}
+                            <button type="button" class="btn btn-danger" onclick="unregisterReservation('{{resaId}}')">Se désinscrire</button>
+                        {{/isRegistered}}
+                        {{^isRegistered}}
+                            <button type="button" class="btn btn-primary" onclick="registerReservation('{{resaId}}')">S'inscrire</button>
+                        {{/isRegistered}}
+
+                        {{#isOwner}}
+                            <button type="button" class="btn btn-warning" onclick="editReservation('{{resaId}}')">Modifier Res</button>
+                        {{/isOwner}}
+                    </td>
+                </tr>
+            {{/resumes}}
+            </table>
+        </script>
+        <!--
+            TODO modifier le titre de la vue selon que la liste affiche toutes les réservations, les réservations organisées par un utilisateur, etc...
+            TODO ajouter les classes de style "owned" (prioritaire) ou "registered"
+        -->
+
+        <section id="createReservation" class="inactive">
+            <h2>Créer une nouvelle réservation</h2>
+            <div class="container d-flex">
+                <div class="row">
+                    <div class="col-sm-8">
+                        Court :
+                        <label>
+                            <input type="text" id="courtId">
+                        </label>
+                        <br>
+                        Date : &nbsp;
+                        <label>
+                            <!-- Format YYYY-MM-DD conseillé pour les <input type="date"> -->
+                            <input type="date" id="startDate">
+                        </label>
+                        <br>
+                        Heure :
+                        <label>
+                            <input type="time" id="startTime">
+                        </label>
+                        <br>
+                        Durée :
+                        <label>
+                            <input type="number" id="duration" value="60" style="width:4em">
+                        </label>
+                        minutes
+                    </div>
+                    <div class="col-sm-2 align-self-end">
+                        <button type="button" class="btn btn-secondary" id="addReservation_button" onclick="createReservation()">
+                            Créer une reservation
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+             SECTION : Détails d'une réservation (version "exemple")
+        ======================================================= -->
+        <section id="reservation" class="inactive">
+            <h2>Détails de la réservation</h2>
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Court</em></div>
+                    <div class="col-sm-8">
+                        <span id="court_update_input" contenteditable="true">Court central</span><br>&nbsp;
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Date</em></div>
+                    <!-- Format modifié pour être plus standard (YYYY-MM-DD) -->
+                    <div class="col-sm-8">
+                        <label>
+                            <input type="date" id="reservationStartDateInput" value="2024-12-24">
+                        </label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Heure début</em></div>
+                    <div class="col-sm-8">
+                        <label>
+                            <input type="time" id="reservationStartTimeInput" value="14:00">
+                        </label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Heure fin</em></div>
+                    <div class="col-sm-8">
+                        <label>
+                            <input type="time" id="reservationEndTimeInput" value="16:00">
+                        </label>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Organisateur</em></div>
+                    <div class="col-sm-8">
+                        <a href="#user/toto">toto</a><br>&nbsp;
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Joueurs</em></div>
+                    <div class="col-sm-8">
+                        <div class="btn-group">
+                            <button type="button" class="btn-sm btn-link dropdown-toggle" data-toggle="dropdown"
+                                    aria-haspopup="true" aria-expanded="false">
+                                toto
+                            </button>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" onclick="unregister('#reservation/0')">Me désinscrire</a>
+                            </div>
+                        </div>
+                        &nbsp;&nbsp;
+                        <div class="btn-group">
+                            <button type="button" class="btn-sm btn-link dropdown-toggle" data-toggle="dropdown"
+                                    aria-haspopup="true" aria-expanded="false">
+                                titi
+                            </button>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="#user/titi">Voir le profil de l'utilisateur</a>
+                                <a class="dropdown-item" href="#reservationList/0/players/toto/registeredReservations">Voir ses réservations</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Commentaires + 2e row pour les boutons -->
+                <div class="row">
+                    <div class="col-sm-4 align-top"><em>Commentaires</em></div>
+                    <div class="col-sm-8">
+                        <ul>
+                            <li><a href="#user/titi">titi</a> : J'espère qu'il va faire beau.</li>
+                            <li><a href="#user/toto">toto</a> : Bof, tant que c'est moi qui gagne...</li>
+                        </ul>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" id="commentText">
+                            <div class="input-group-append">
+                                <button class="btn btn-outline-secondary" type="button">Commenter</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2e rangée pour les boutons d'action -->
+                <div class="row">
+                    <div class="col-sm">
+                        <button type="button" class="btn btn-primary" id="reservationUpdateButton">Mettre à jour cette réservation</button>
+                    </div>
+                    <div class="col-sm">
+                        <button type="button" class="btn btn-danger" id="reservationDeleteButton">Supprimer cette réservation</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TODO : Templating Mustache, logiques de modification/suppression côté API, liens vers sous-ressources -->
+
+        <!-- =======================================================
+             SCRIPT : Ajout de commentaire
+        ======================================================= -->
+        <script>
+    function handleAddCommentClick(reservationId) {
+        const commentContent = prompt("Entrez votre commentaire:");
+        if (commentContent) {
+            addCommentToReservation(reservationId, commentContent);
+        }
+    }
+
+    async function addCommentToReservation(reservationId, commentContent) {
+        try {
+            const userId = localUser.id; // ID de l'utilisateur connecté
+
+            const data = {
+                authorId: userId,
+                content: commentContent
+            };
+            let idSerealisable = await findReservationSerialisableId(reservationId);
+            if (idSerealisable === null) {
+                throw new Error("Réservation non trouvée.");
+            }
+            const response = await sendRequest(`/reservations/${idSerealisable}/comment`, 'POST', data);
+            if (!response.ok) {
+                throw new Error(`Erreur lors de l'ajout du commentaire. Code: ${response.status}`);
+            }
+            if (response.status !== 204) { // 204 No Content => pas de JSON
+                const responseBody = await response.json();
+                console.log("Réponse du serveur:", responseBody);
+                token = response.headers.get("Authorization").substring(7);
+                console.log("In addCommentToReservation: Authorization = " + token);
+            }
+
+            loadReservation(idSerealisable);
+        } catch (error) {
+            console.error("Erreur :", error);
+            displayRequestResult("Erreur lors de l'ajout du commentaire", "alert-danger");
+        }
+    }
+
+    async function findReservationSerialisableId(reservationCourId) {
+        try {
+            const response = await sendRequest("/reservations", "GET");
+
+            if (!response.ok || !response.headers.get("Content-Type").includes("application/json")) {
+                throw new Error("Bad response code (" + response.status + ").");
+            }
+
+            const responseBody = await response.json();
+            const promises = responseBody.reservations.map(async (reservationLink) => {
+                const reservationResponse = await sendRequest("/" + reservationLink.link, "GET");
+
+                if (reservationResponse.ok || reservationResponse.status === 304) {
+                    const reservation = await reservationResponse.json();
+                    const reservationDetails = getReservationResume(reservation, reservationLink.link);
+
+                    if (reservationDetails.courtId === reservationCourId) {
+                        return reservationDetails.resaId.split("/")[1]; // Retourner l'ID sérialisable
+                    }
+                }
+                return null;
+            });
+
+            // Attendre que toutes les promesses soient résolues et récupérer le premier ID valide
+            const results = await Promise.all(promises);
+            const validId = results.find(id => id !== null);
+
+            return validId || null; // Retourne null si aucun ID valide n'est trouvé
+        } catch (err) {
+            console.error("Erreur lors de la récupération des réservations :", err);
+            displayRequestResult("Erreur de récupération de la liste de réservations.", "alert-danger");
+            return null;
+        }
+    }
+</script>
+
+        <!-- =======================================================
+             SCRIPT : Suppression et mise à jour de réservation
+        ======================================================= -->
+        <script>
+    async function handleDeleteReservation(reservationId) {
+        if (!confirm("Voulez-vous vraiment supprimer cette réservation ?")) return;
+
+        try {
+            reservationId = await findReservationSerialisableId(reservationId);
+            const response = await sendRequest(`/reservations/${reservationId}`, "DELETE");
+            if (response.ok) {
+                token = response.headers.get("Authorization").substring(7);
+                console.log("In handleDeleteReservation: Authorization = " + token);
+                displayRequestResult("Réservation supprimée avec succès.", "alert-success");
+                loadReservationList();
+            } else {
+                throw new Error(`Erreur lors de la suppression. Code: ${response.status}`);
+            }
+        } catch (error) {
+            console.error("Erreur :", error);
+            displayRequestResult("Erreur lors de la suppression de la réservation.", "alert-danger");
+        }
+    }
+
+    async function handleUpdateReservation(reservationId) {
+        // Récupérer les valeurs des champs de formulaire
+        const startDate = document.getElementById("updateStartDate").value;
+        const startTime = document.getElementById("updateStartTime").value;
+        const endDate   = document.getElementById("updateEndDate").value;
+        const endTime   = document.getElementById("updateEndTime").value;
+        const courtId   = document.getElementById("updateCourtId").value;
+
+        // Vérifier la présence des champs
+        if (!startDate || !startTime || !endDate || !endTime || !courtId) {
+            console.error("Tous les champs doivent être remplis.");
+            displayRequestResult("Veuillez remplir tous les champs requis.", "alert-danger");
+            return;
+        }
+
+        // Construction des dates
+        const startDateTime = new Date(`${startDate}T${startTime}:00Z`);
+        const endDateTime   = new Date(`${endDate}T${endTime}:00Z`);
+
+        // Conversion en ISO8601
+        const startTimeISO = startDateTime.toISOString();
+        const endTimeISO   = endDateTime.toISOString();
+
+        const data = {
+            courtId,
+            startTime: startTimeISO,
+            endTime: endTimeISO
+        };
+
+        // Trouver l'ID sérialisable
+        reservationId = await findReservationSerialisableId(reservationId);
+        if (!reservationId) {
+            console.error("ID de réservation introuvable.");
+            displayRequestResult("Erreur : réservation introuvable.", "alert-danger");
+            return;
+        }
+
+        // Envoi de la requête PUT
+        try {
+            const response = await sendRequest(`/reservations/${reservationId}`, "PUT", data);
+            if (response.ok) {
+                const authHeader = response.headers.get("Authorization");
+                if (authHeader) {
+                    const token = authHeader.substring(7);
+                    console.log("In handleUpdateReservation: Authorization =", token);
+                } else {
+                    console.error("Authorization header missing.");
+                }
+
+                displayRequestResult("Réservation mise à jour avec succès.", "alert-success");
+                loadReservation(reservationId);
+            } else {
+                const errorBody = await response.text();
+                throw new Error(`Erreur lors de la mise à jour. Code: ${response.status}, Détails: ${errorBody}`);
+            }
+        } catch (error) {
+            console.error("Erreur :", error);
+            displayRequestResult("Erreur lors de la mise à jour de la réservation.", "alert-danger");
+        }
+    }
+</script>
+
+        <!-- =======================================================
+             TEMPLATE Mustache : Réservation pour le owner
+        ======================================================= -->
+        <script id="reservationOwnerTemplate" type="x-tmpl-mustache">
+    <div class="reservation">
+        <h2>Réservation</h2>
+        <p><strong>Court :</strong> {{courtId}}</p>
+        <p><strong>Propriétaire :</strong> {{ownerId}}</p>
+        <p><strong>Début :</strong> {{formattedStartDate}} {{formattedStartTime}}</p>
+        <p><strong>Fin :</strong> {{formattedEndDate}} {{formattedEndTime}}</p>
+
+        <h3>Joueurs</h3>
+        <ul>
+            {{#players}}
+            <li><a href="{{link}}">{{link}}</a></li>
+            {{/players}}
+        </ul>
+
+        <h3>Commentaires</h3>
+        <div class="comments">
+            {{#comments}}
+            <p><strong>{{authorId}} :</strong> {{content}}</p>
+            {{/comments}}
+        </div>
+
+        <h3>Gérer la réservation</h3>
+        <label for="updateCourtId">Modifier le nom du court :</label>
+        <input type="text" id="updateCourtId" value="{{courtId}}" />
+
+        <label for="updateStartDate">Modifier la date de début :</label>
+        <input type="date" id="updateStartDate" value="{{formattedStartDate}}" />
+
+        <label for="updateStartTime">Modifier l'heure de début :</label>
+        <input type="time" id="updateStartTime" value="{{formattedStartTime}}" />
+
+        <label for="updateEndDate">Modifier la date de fin :</label>
+        <input type="date" id="updateEndDate" value="{{formattedEndDate}}" />
+
+        <label for="updateEndTime">Modifier l'heure de fin :</label>
+        <input type="time" id="updateEndTime" value="{{formattedEndTime}}" />
+
+        <button onclick="handleUpdateReservation('{{courtId}}')">Mettre à jour</button>
+        <button onclick="handleDeleteReservation('{{courtId}}')">Supprimer</button>
+    </div>
+</script>
+
+        <!-- =======================================================
+             TEMPLATE Mustache : Réservation standard (non-propriétaire)
+        ======================================================= -->
+        <script id="reservationTemplate" type="x-tmpl-mustache">
+    <div class="reservation">
+        <h2>Réservation</h2>
+        <p><strong>Court :</strong> {{courtId}}</p>
+        <p><strong>Propriétaire :</strong> {{ownerId}}</p>
+        <p><strong>Début :</strong> {{startTime}}</p>
+        <p><strong>Fin :</strong> {{endTime}}</p>
+
+        <h3>Joueurs</h3>
+        <ul>
+            {{#players}}
+            <li><a href="{{link}}">{{link}}</a></li>
+            {{/players}}
+        </ul>
+
+        <h3>Commentaires</h3>
+        <div class="comments">
+            {{#comments}}
+            <p><strong>{{authorId}} :</strong> {{content}}</p>
+            {{/comments}}
+        </div>
+
+        <!-- Bouton qui appelle handleAddCommentClick avec l'ID de la réservation -->
+        <button class="add-comment-button" onclick="handleAddCommentClick('{{courtId}}')">Ajouter un commentaire</button>
+    </div>
+</script>
+
+        <section id='editReservation' class='inactive'>
+            <h2>Modifier la réservation</h2>
+            <div class="container">
+                <form id="editReservationForm">
+                    <div class="form-group">
+                        <label for="editCourtId">Court :</label>
+                        <input type="text" class="form-control" id="editCourtId" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editStartDate">Date de début :</label>
+                        <input type="date" class="form-control" id="editStartDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editStartTime">Heure de début :</label>
+                        <input type="time" class="form-control" id="editStartTime" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editDuration">Durée :</label>
+                        <input type="number" class="form-control" id="editDuration" required>
+                    </div>
+                    <button type="button" class="btn btn-primary" onclick="submitReservationUpdate()">Enregistrer les modifications</button>
+                    <button type="button" class="btn btn-secondary" onclick="location.hash='#reservationList'">Annuler</button>
+                </form>
+            </div>
+        </section>
+
+
+
+        <section id='error' class='inactive'>
+            <h2>Erreur</h2>
+            <p>Y a comme qui dirait un trou dans la raquette...</p>
+            <br>
+            <img src="https://static.turbosquid.com/Preview/2020/05/20__03_45_14/Tennis_Racket_With_A_Hole_WSubdiv0_0001.jpgA5C0CA4D-CAF5-4AAF-9417-5E6DDF3E5F2FDefaultHQ.jpg" style="width: 500px" alt="trou">
+        </section>
+
+        <!--
+            Template du résumé d'une réservation à inclure dans les affichages des listes.
+        -->
+        <script id="reservationResumeTemplate" type="x-tmpl-mustache">
+                <tr>
+                    <td><a href="#{{resaId}}">{{courtId}}</a></td>
+                    <td>{{startDate}}</td>
+                    <td>{{startTime}}</td>
+                    <td><a href="#user/{{ownerId}}">{{ownerId}}</a></td>
+                </tr>
+        </script>
+    </article>
+</div>
+
+<footer>
+    <div>Licence : <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/fr/"><img
+            alt="Licence Creative Commons" style="border-width:0; vertical-align:middle;"
+            src="https://i.creativecommons.org/l/by-nc-sa/3.0/fr/88x31.png"/></a></div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="js/vendor/jquery.js"></script>
+<script src="js/vendor/popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+
+<script>
+    // Exemple d'utilisation d'affichage du format de date et d'heure
+    const now = new Date();
+    document.getElementById("test").innerText = getFormattedDate(now);
+    document.getElementById("test2").innerText = getFormattedTime(now);
+</script>
+</body>
+</html>

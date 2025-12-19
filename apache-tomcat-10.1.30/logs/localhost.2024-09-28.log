@@ -1,0 +1,5 @@
+28-Sep-2024 03:24:09.086 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+28-Sep-2024 03:24:09.087 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+28-Sep-2024 03:24:09.089 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@6f80fafe')
+28-Sep-2024 03:24:09.158 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+28-Sep-2024 03:24:09.158 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
